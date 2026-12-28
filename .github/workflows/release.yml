@@ -140,7 +140,7 @@ jobs:
       # The AAB is NOT attached to the GitHub Release (it is for Play Store upload only).
       - name: Create GitHub Release
         if: startsWith(github.ref, 'refs/tags/')
-        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
         with:
           files: app/build/outputs/apk/release/*.apk
           generate_release_notes: true
